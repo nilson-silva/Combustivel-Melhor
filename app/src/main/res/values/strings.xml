@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Combustivel_melhor</string>
+    <string name="waiting_values">Aguardando valores</string>
+    <string name="search">Buscar</string>
+    <string name="consume">Consumo %s</string>
+    <string name="define_consume">Defina o consumo</string>
+    <string name="define_value">Defina o valor</string>
+    <string name="value">Valor %s</string>
+    <string name="result">%s é a melhor opção!</string>
+    <string name="equality">Os combustíveis são equivalentes!</string>
+</resources>
